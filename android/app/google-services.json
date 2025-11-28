@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "495764227973",
+    "project_id": "superday-app-4c541",
+    "storage_bucket": "superday-app-4c541.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:495764227973:android:e64d80777f8027040f26ec",
+        "android_client_info": {
+          "package_name": "com.example.flutter_super_day"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDj4W9UHH1irr7CrwAi3350qGlMcR2rZqk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
